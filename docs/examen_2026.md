@@ -13,4 +13,4 @@ En particulier, nous testerons l'automate "Bugs", imaginé dans les années 1990
 
 ![Règles de Bugs](img/TP_exam_2026_iteration.gif)
 
-![Simulation TP examen](img/TP_exam_2025_example.gif)
+![Simulation TP examen](img/TP_exam_2026_example.gif)
